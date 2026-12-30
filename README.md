@@ -99,7 +99,7 @@ ELF internals, coverage-guided fuzzing, crash analysis, memory safety
 ### `.contrib` — activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/pemos-dev/pemos-dev/output/snake.svg" width="100%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/pemos-dev/pemos-dev/refs/heads/main/assets/snake.yml" width="100%" alt="Contribution snake" />
 </div>
 
 <br/>
