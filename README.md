@@ -96,9 +96,23 @@ ELF internals, coverage-guided fuzzing, crash analysis, memory safety
 
 ---
 
+### `.contrib` — activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/pemos-dev/pemos-dev/output/snake.svg" width="100%" alt="Contribution snake" />
+</div>
+
+<br/>
+
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/github-pemos--dev-1c1c1c?style=flat-square&logo=github&logoColor=d0d0d0)](https://github.com/pemos-dev)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B4048,100:1C1F24&height=42&section=header&text=CONNECT%20WITH%20ME&fontSize=18&fontColor=FFFFFF&fontAlignY=50" width="100%" alt="Connect with me" />
+
+[![Email](https://img.shields.io/badge/EMAIL-pemos.dev%40gmail.com-1c1c1c?style=for-the-badge&logo=gmail&logoColor=d0d0d0)](mailto:pemos.dev@gmail.com)
+![Discord](https://img.shields.io/badge/DISCORD-pemos__dev-1c1c1c?style=for-the-badge&logo=discord&logoColor=d0d0d0)
+[![CTFtime](https://img.shields.io/badge/CTFTIME-282738-1c1c1c?style=for-the-badge)](https://ctftime.org/user/282738)
+[![GitHub](https://img.shields.io/badge/GITHUB-pemos--dev-1c1c1c?style=for-the-badge&logo=github&logoColor=d0d0d0)](https://github.com/pemos-dev)
+
 ![Views](https://komarev.com/ghpvc/?username=pemos-dev&style=flat-square&color=555555&label=views)
 
 <sub><code>exit(0)</code></sub>
