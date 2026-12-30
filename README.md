@@ -1,5 +1,6 @@
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Pemos - Vulnerability Research" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=9A9A9A&center=true&vCenter=true&width=600&lines=%24+.%2Fharness+--fuzz;%5B!%5D+crash+found%2C+triaging...;%5B%2B%5D+root+cause+identified" alt="Animated terminal" />
 </div>
 
 <br/>
@@ -54,6 +55,43 @@ $ ldd ./pemos
 - **Memory corruption:** stack and heap bug classes, allocator behavior, crash determinism.
 - **Tooling:** small CLI utilities for ELF inspection, diffing and automation.
 
+</details>
+
+### `.interactive` — click a command
+
+<details>
+<summary><code>$ cat focus.txt</code></summary>
+
+```text
+ELF internals, coverage-guided fuzzing, crash analysis, memory safety
+```
+
+</details>
+
+<details>
+<summary><code>$ ./workflow --verbose</code></summary>
+
+1. Map the attack surface.
+2. Write a harness and build it with ASan/UBSan.
+3. Fuzz, then deduplicate the crashes.
+4. Find the root cause in GDB.
+5. Write a minimal PoC and a mitigation note.
+
+</details>
+
+<details>
+<summary><code>$ ./crackme</code> — can you decode this?</summary>
+
+```text
+6b 65 65 70 20 66 75 7a 7a 69 6e 67
+```
+
+<details>
+<summary>show answer</summary>
+
+`keep fuzzing`
+
+</details>
 </details>
 
 ---
